@@ -7,19 +7,19 @@ we learned a lot while working on this project. we failed so many times and we n
 
 **Team-Members.**
 
-1. Saurav Chavan.
+1. Gaurav Chavan.
 
-2. Rishita Mukherjee.
+2. Ankit Mukherjee.
 
 3. Sagar Kumar Behera.
 
-4. Kratika Jharbade.
+4. Ankita Jharbade.
 
-5. Amrit chandra kumar
+5. Vishal kumar Chandra
 
 **In the construct week.**
 
-This is our Third collaborative project from the Masai school, and we got only 1 week to complete it,
+This is our Second collaborative project from the Masai school, and we got only 1 week to complete it,
 so it was a challenging journey for us. we faced a lot of challenges because some things are new to us and
 we have to complete it on time, so we first decide to study our website and then divide our work. we learned a lot while working together,
 we failed a lot of times but we never give up, we used to help each other solve the problems of our project, and in the last, we finally made our project successfully.
